@@ -1,0 +1,17 @@
+experiment_id,random_seed,object_count,distribution,movement_level,object_size,best_algorithm,best_configuration,best_time_ms,second_best_algorithm,second_best_configuration,second_best_time_ms,performance_gap_percent
+EXP_1,1337,1000,Random,Static,Medium,SweepAndPrune,SweepAndPrune,0.25235,UniformGrid,Grid_20.0,0.455305,80.42599564097483
+EXP_10,1337,1000,Random,Medium,Medium,SweepAndPrune,SweepAndPrune,0.241332,UniformGrid,Grid_20.0,0.45804,89.79662871065587
+EXP_11,1337,1000,Random,Medium,Large,SweepAndPrune,SweepAndPrune,0.62434,UniformGrid,Grid_25.0,1.20739,93.38661626677771
+EXP_12,1337,1000,Random,Medium,Mixed,SweepAndPrune,SweepAndPrune,0.436205,UniformGrid,Grid_25.0,1.00229,129.77499111656215
+EXP_13,1337,1000,Uniform,Medium,Medium,SweepAndPrune,SweepAndPrune,0.227902,UniformGrid,Grid_20.0,0.378562,66.10736193627086
+EXP_14,1337,1000,Random,Medium,Medium,SweepAndPrune,SweepAndPrune,0.233362,UniformGrid,Grid_20.0,0.436907,87.22285547775557
+EXP_15,1337,1000,SingleCluster,Medium,Medium,SweepAndPrune,SweepAndPrune,0.944908,UniformGrid,Grid_10.0,1.64693,74.29527530722568
+EXP_16,1337,1000,MultipleClusters,Medium,Medium,SweepAndPrune,SweepAndPrune,0.363537,UniformGrid,Grid_10.0,0.770092,111.83318341736879
+EXP_2,1337,1000,Random,Low,Medium,SweepAndPrune,SweepAndPrune,0.334178,UniformGrid,Grid_10.0,0.432808,29.514210989352996
+EXP_3,1337,1000,Random,Medium,Medium,SweepAndPrune,SweepAndPrune,0.254107,UniformGrid,Grid_20.0,0.389797,53.39876508714831
+EXP_4,1337,1000,Random,High,Medium,SweepAndPrune,SweepAndPrune,0.255292,UniformGrid,Grid_20.0,0.392643,53.80152922927471
+EXP_5,1337,1000,MultipleClusters,Static,Medium,SweepAndPrune,SweepAndPrune,0.374415,UniformGrid,Grid_10.0,0.799758,113.6020191498738
+EXP_6,1337,1000,MultipleClusters,Low,Medium,SweepAndPrune,SweepAndPrune,0.388977,UniformGrid,Grid_10.0,0.932933,139.842715636143
+EXP_7,1337,1000,MultipleClusters,Medium,Medium,SweepAndPrune,SweepAndPrune,0.384688,UniformGrid,Grid_10.0,0.77689,101.95327122239321
+EXP_8,1337,1000,MultipleClusters,High,Medium,SweepAndPrune,SweepAndPrune,0.372857,UniformGrid,Grid_20.0,0.684507,83.58432321238438
+EXP_9,1337,1000,Random,Medium,Small,SweepAndPrune,SweepAndPrune,0.115693,UniformGrid,Grid_20.0,0.252017,117.83253956592014
